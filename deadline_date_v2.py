@@ -1,4 +1,4 @@
-
+#Version 2: Added deadline and date String formatting
 # Deadline and Date Formatter - Version 2
 
 from datetime import date
