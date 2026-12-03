@@ -1,4 +1,5 @@
-# Deadline and Date Formatter - Version 1
+#Version 1: Deadline and Date input and output
+# Deadline and Date Formatter - Basic input and Output 
 
 event_title = input("Enter event title: ")
 year = input("Enter year: ")
